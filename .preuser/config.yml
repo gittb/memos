@@ -20,3 +20,18 @@ journeys:
   - name: search-memos
     goal: As a brand-new user, register, create a memo containing a distinctive word like "pineapple", then use the search box to search for "pineapple".
     success: The filtered timeline shows the memo containing "pineapple" as a search result.
+  - name: create-checklist-memo
+    goal: As a brand-new user, register an account, then write a memo containing a markdown task list with items like "- [ ] Water the plants" and "- [ ] Walk the dog" and save it.
+    success: The saved memo appears in the timeline rendered as a checklist with tickable checkboxes next to the items "Water the plants" and "Walk the dog".
+  - name: pin-a-memo
+    goal: As a brand-new user, register, write and save a memo such as "Important announcement", then use that memo's action menu to pin it.
+    success: The memo "Important announcement" is shown in the timeline marked as pinned (a pin indicator is visible on the memo).
+  - name: archive-a-memo
+    goal: As a brand-new user, register, write and save a memo such as "Old note to archive", then use that memo's action menu to archive it.
+    success: The Home timeline no longer shows "Old note to archive", and the memo appears on the Archived view instead.
+  - name: set-memo-visibility-public
+    goal: As a brand-new user, register, then compose a memo such as "Visible to everyone", set its visibility to Public using the visibility selector in the composer, and save it.
+    success: The saved memo "Visible to everyone" is shown in the timeline with a Public visibility indicator on it.
+  - name: update-display-name-in-settings
+    goal: As a brand-new user, register, then open the Settings page and change the account display name to "Casey Note".
+    success: The Settings profile area shows the display name "Casey Note" saved on the account.
