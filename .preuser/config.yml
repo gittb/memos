@@ -1,0 +1,22 @@
+# Memos — plugin-drafted, human-reviewed. bringup: compose-pull (constructed root compose pulls
+# neosmemo/memos, single-service SQLite). blocker: none (RUNNABLE) — self-signup (first user = host).
+up:
+  url: http://localhost:5230
+  health: /
+  ready_timeout_s: 300
+journeys:
+  - name: sign-up-as-host
+    goal: As the very first visitor to a brand-new instance, register a new account by choosing a username and password and submitting the sign-up form.
+    success: The app is signed in and shows the main memo timeline with a memo composer and a Home view — the sign-up and sign-in forms are no longer visible.
+  - name: create-first-memo
+    goal: As a brand-new user, register an account, then write a short memo such as "My first memo in Memos" in the composer and save it.
+    success: The newly written memo text "My first memo in Memos" appears as a posted memo in the timeline on the Home view.
+  - name: tag-a-memo
+    goal: As a brand-new user, register an account, then compose and save a memo whose text includes a hashtag such as "Buy milk #errands" so the tag is attached.
+    success: A saved memo containing the text "Buy milk" and the tag "#errands" is shown in the timeline, with "errands" also appearing as a tag in the Tags list.
+  - name: edit-a-memo
+    goal: As a brand-new user, register, write and save a memo, then open that memo's edit action and change its text to "Updated memo content" and save the edit.
+    success: The memo in the timeline now displays the text "Updated memo content" instead of its original wording.
+  - name: search-memos
+    goal: As a brand-new user, register, create a memo containing a distinctive word like "pineapple", then use the search box to search for "pineapple".
+    success: The filtered timeline shows the memo containing "pineapple" as a search result.
