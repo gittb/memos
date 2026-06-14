@@ -1,0 +1,4 @@
+services:
+  memos:
+    image: neosmemo/memos:stable
+    ports: ["5230:5230"]
